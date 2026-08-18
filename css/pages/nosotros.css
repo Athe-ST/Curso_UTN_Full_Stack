@@ -1,0 +1,11 @@
+
+.p{
+    text-align: justify;
+    padding-bottom: 3rem;
+    max-width: 1100px;
+}
+
+strong, b {
+    display: inline; 
+    font-weight: bold;
+}
